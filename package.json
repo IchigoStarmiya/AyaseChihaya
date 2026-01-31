@@ -14,7 +14,7 @@
     "distinct-colors": "^3.0.0",
     "eris": "^0.17.2",
     "eris-reactions": "^0.1.4",
-    "eslint": "^7.2.0",
+    "eslint": "^9.26.0",
     "fuse.js": "^6.0.4",
     "howlongtobeat": "^1.7.0",
     "iwanthue": "^2.0.0",
